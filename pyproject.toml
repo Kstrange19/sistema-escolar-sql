@@ -1,0 +1,18 @@
+[project]
+name = "sistema-escolar"
+version = "0.1.0"
+package-mode = false
+description = ""
+authors = [
+    {name = "Kauã Amado",email = "kauaamado5@gmail.com"}
+]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
